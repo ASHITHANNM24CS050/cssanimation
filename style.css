@@ -1,0 +1,92 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 5vh;
+    padding: 10%;
+    overflow: hidden;
+    background-image: url("background.jpg");
+    background-size: cover;
+}
+
+.scroll {
+    white-space: nowrap;
+    animation: scroll 10s linear infinite;
+    font-size: 50px;
+    font-weight: 500;
+    color:darkcyan;
+    display: flex;
+    justify-content: center;
+    width: 760px;
+    border-radius: 8px;
+}
+
+.blink {
+    animation: blink 2s alternate infinite;
+    margin-top: 40px;
+    font-size: 100px;
+    color:white;
+    display: flex;
+    justify-content: center;
+    font-weight: 500;
+}
+
+.scroll {
+    white-space: nowrap;
+    animation: scroll 10s linear infinite;
+    font-size: 80px;
+    font-weight: 700;
+    background-color:darkcyan;
+    color: white;
+    display: flex;
+    justify-content: center;
+    width: 760px;
+    border-radius: 8px;
+}
+
+.blink {
+    animation: blink 2s alternate infinite;
+    margin-top: 40px;
+    font-size: 100px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-weight: 500;
+}
+
+
+
+@keyframes scroll {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
